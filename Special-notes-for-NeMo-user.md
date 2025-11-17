@@ -1,4 +1,4 @@
-## Use NeMo `GPTModel` to customize your model class
+## Case 1: When using NeMo `GPTModel` to customize your model class
 
 ### Applied users
 
