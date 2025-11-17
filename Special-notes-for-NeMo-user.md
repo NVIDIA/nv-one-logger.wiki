@@ -2,7 +2,7 @@
 
 ### Applied users
 
-NeMo `main` and `25.09`, `25.11`
+NeMo `main` and `25.09`, `25.11` NeMo containers.
 
 ### Instructions
 
